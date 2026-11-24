@@ -58,3 +58,6 @@ Product, price, gross margin, B2C or B2B, target market (default US), **where go
 | 私域: lead registration, screening, chat scripts, FAQ | `conversational-sales` |
 | Network and IP checks, which network to use for accounts, login challenges, account association | `network-environment` |
 | Organic social: TikTok, Instagram, YouTube, Pinterest and others; what and how often to post | `social-media` |
+| Organic search and AI search (SEO & GEO): product/collection pages, Schema, ChatGPT/Perplexity citations | `seo-geo` |
+| TikTok Shop US: store setup, local fulfillment SLAs, affiliate seeding, shoppable videos, LIVE & GMV Max | `tiktok-shop` |
+| Overseas customer support, returns, negative reviews, Stripe/PayPal chargebacks and disputes | `customer-support-and-disputes` |

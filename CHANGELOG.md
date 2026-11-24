@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.7.0 (2026-11-25)
+
+- Added `seo-geo`: ecommerce SEO for Shopify/independent stores + GEO (Generative Engine Optimization) for ChatGPT, Perplexity and Google AI Overviews, with CoreSeat worked examples and JSON-LD template
+- Added `tiktok-shop`: TikTok Shop US playbook covering unit economics, local US fulfillment SLAs & FBT, product listings, affiliate seeding & commission tiers, shoppable videos, LIVE basics, GMV Max coordination and a 30-day CoreSeat launch example
+- Added `customer-support-and-disputes`: overseas customer support SOP, return vs. keep-the-item math, native English reply templates (China-direct and US-warehouse variants), Stripe/PayPal/Shopify Payments chargeback prevention & representment evidence checklist, and FTC-compliant negative review replies
+- Unified all legacy `SKILL.zh.md` files (`paid-ads`, `growth-strategy`, `ugc-video`, `ads-optimization`, `cold-outreach`, `ad-copy`, `email-marketing`) into concise Chinese navigation guides linking directly to `references/`
+
 ## 2.6.1 (2026-11-25)
 
 - Fixed Claude Code plugin install commands in `README.md` (`/plugin marketplace add` + `/plugin install marketing-skill-hub@aronhy-marketing`), added `network-environment` to the top intro, and added an inline usage example
