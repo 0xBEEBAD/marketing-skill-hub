@@ -37,7 +37,7 @@ A sending setup that protects the main domain, lands in the inbox, and can grow 
 ## Compliance
 
 - **CAN-SPAM (US)**: no misleading From names or subject lines, include a valid physical postal address, provide a clear way to opt out, and honor opt-outs within 10 business days.
-- **Gmail and Yahoo sender requirements**: authenticate domains, keep spam complaint rates very low (well under 0.3%), and, for bulk senders, support one-click unsubscribe.
+- **Gmail, Yahoo and Microsoft (Outlook / Hotmail) sender requirements**: authenticate domains (SPF, DKIM, DMARC), keep spam complaint rates very low (well under 0.3%), and, for bulk senders, support one-click unsubscribe.
 - **Other markets**: EU/UK (GDPR, PECR) and Canada (CASL) have stricter consent rules; check before emailing contacts there.
 - These rules change; tell the user to confirm current requirements.
 

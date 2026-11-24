@@ -22,7 +22,7 @@ A clear picture of what happened, why it happened and what to do next, based on 
 
 ## Diagnostic tree
 
-CPA = CPM ÷ (CTR × CVR) ÷ 1000, roughly. When CPA changes, find which input moved:
+CPA ≈ (CPM ÷ 1000) ÷ (CTR × CVR), with CTR and CVR as decimals (e.g. 1.5% = 0.015). When CPA changes, find which input moved:
 
 - **CPM up** → seasonality, more competition, audience saturation, low-quality creative
 - **CTR down** → creative fatigue (check frequency), weaker new creatives, audience mismatch

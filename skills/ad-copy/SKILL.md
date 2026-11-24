@@ -5,87 +5,33 @@ description: Generate ad copy from many different angles for Meta, Google and Ti
 
 # Multi-Angle Ad Copy
 
-## Goal
-
-A labeled set of ad copy across distinct angles and platforms, ready to test, that sounds like it was written by a native speaker.
-
-## Before you start: gather context
+## Gather context first
 
 Read `.agents/product-context.md` first if it exists and only ask for what is missing. If it doesn't exist, gather the facts below and offer to create it (template: `growth-strategy` → `references/product-context-template.md`).
 
-- Product, price, offer, key benefits and proof (reviews, numbers, guarantees)
-- Target customer and their main problem
-- Awareness level of the audience (see below)
-- Platforms and placements
-- Words or claims to avoid (compliance, brand voice)
-- Where goods ship from (China direct or local stock) and the real delivery time; ask if unknown
+Product, price, offer, key benefits and real proof (reviews, numbers, guarantees), target customer and main problem, audience awareness level, platforms and placements, words or claims to avoid, and where goods ship from (China direct or local stock) with real delivery time.
 
-## Awareness levels
+## What to do
 
-Match the opening to how much the reader already knows:
-
-1. **Unaware**: lead with a story, a surprising fact or a relatable moment
-2. **Problem-aware**: name the problem in their words
-3. **Solution-aware**: show why this approach beats the alternatives
-4. **Product-aware**: proof, comparison, offer
-5. **Most aware**: offer and urgency only
-
-## Angle library
-
-Generate at least one variant per relevant angle:
-
-| Angle | Core idea |
+| User wants | Read |
 |---|---|
-| Pain | The frustration they feel today |
-| Outcome | The life after the problem is solved |
-| Social proof | What other customers say or how many use it |
-| Authority | Expert, certification, press, data |
-| Comparison | Us vs the usual option (without naming competitors unfairly) |
-| Objection buster | Answer the main reason people hesitate |
-| Demo / how it works | Show the mechanism in one line |
-| Story | Founder or customer story |
-| Identity | Who this product is for ("for people who…") |
-| Value | Cost per use, savings, bundle |
-| Risk reversal | Guarantee, free returns, trial |
-| Curiosity | An unexpected claim that makes them stop |
-| Honest urgency | Real deadlines or limited stock only |
-
-Copy frameworks to structure longer text: PAS (problem, agitate, solution), BAB (before, after, bridge), AIDA.
-
-## Platform formats
-
-- **Meta**: primary text (first ~125 characters show before "See more", so put the hook there), headline (~40 characters), description optional, CTA button
-- **Google RSA**: headlines up to 30 characters, descriptions up to 90 characters; each headline must work alone in any combination
-- **TikTok**: short ad text (keep it brief), with the real hook in the video's first seconds and on-screen text
-
-## Writing native-sounding English
-
-- Conversational, second person, short sentences, contractions ("you'll", "it's")
-- Specific beats generic: "dries in 10 minutes" beats "fast-drying"
-- Avoid patterns that read as translated: "high quality", "best choice", "Dear customer", "Our company is professional", stacked adjectives, random capitalization, exclamation marks everywhere
-- Avoid policy risks: no personal-attribute questions, no unprovable superlatives (see `paid-ads` (`references/ad-policy-compliance.md`))
-
-## Workflow
-
-1. Confirm product facts and proof; never invent numbers, reviews or claims.
-2. Pick the 5–8 most relevant angles for the awareness level.
-3. For each angle, write 3 hooks, then full copy for the best one per platform.
-4. Label every variant so test results can be traced back to the angle.
-5. Flag any claim the user must verify.
-
-## Output format
-
-Table: ID, angle, awareness level, platform, hook, primary text / description, headline, CTA, claims to verify. Then a short note on which 3 variants to test first and why.
+| Write multi-angle ad copy, Meta primary text/headlines, Google RSAs, TikTok ad text | `references/copy-frameworks-and-formats.md` + `references/hook-bank-and-native-english.md` |
+| Fix translated-sounding English copy or brainstorm hooks by angle | `references/hook-bank-and-native-english.md` |
 
 ## How to work
 
 - If the user seems new or uses an abbreviation you are about to rely on (CPA, ROAS, CAPI, SPF…), explain it in one plain line the first time; definitions: `growth-strategy` → `references/glossary.md`.
-- Before answering, read the reference file listed under References below. Paths are relative to this skill's folder.
+- Before answering, read the reference file(s) in the matching row above. Paths are relative to this skill's folder.
 - Stay in this skill. Mention related skills as next steps; load another skill only when the user asks for that work or the answer needs its platform-specific details.
 - If `.agents/product-context.md` does not exist, end your reply with a one-line offer to save the product facts there.
 
-## References
+## Core rules
 
-- `references/hook-bank-and-native-english.md`: hook templates by angle, worked example, translated-to-native fixes
+- Never invent numbers, reviews, certifications or fake urgency; flag any claim the user must verify.
+- Write conversational native English: short sentences, contractions, concrete specifics, zero "high quality / best choice / Dear customer".
+- Label every variant by ID and angle so test results can be traced back to the angle.
+- Respect platform character limits and policy rules: no personal-attribute questions or unprovable superlatives (see `paid-ads` → `references/ad-policy-compliance.md`).
 
-Related skills: video scripts → `ugc-video` · testing copy → `ads-optimization` · platform setup → `paid-ads`
+## Related skills
+
+Video scripts → `ugc-video` · Testing copy → `ads-optimization` · Platform setup and policy → `paid-ads` · Landing page copy → `growth-strategy`

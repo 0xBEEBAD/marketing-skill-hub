@@ -29,7 +29,7 @@ Exported metrics for this period and the previous one (spend, CPM, CTR, CVR, CPA
 
 ## Core rules
 
-- CPA ≈ CPM ÷ (CTR × CVR) ÷ 1000. When CPA moves, find which input moved before acting.
+- CPA ≈ (CPM ÷ 1000) ÷ (CTR × CVR), with CTR and CVR as decimals (e.g. 1.5% = 0.015). When CPA moves, find which input moved before acting.
 - Test big variables first: concept, then hook, then format, then copy.
 - Read metrics top-down: hook rate → hold → CTR → CVR → CPA. Fix the first stage that fails.
 - Cross-check platform numbers with real store orders; track MER (revenue ÷ ad spend).

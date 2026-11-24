@@ -2,16 +2,16 @@
 
 > For agents: use when the user asks about Black Friday, Cyber Monday, BFCM, Q4, holiday or peak-season ads. Compute dates from the current year (US Thanksgiving is the fourth Thursday of November; Black Friday is the next day; Cyber Monday is the following Monday). Discounts must be real; no fake reference prices or fake countdowns. Shipping cut-offs depend on the user's carrier and fulfillment; tell them to confirm.
 
-## 2026 年关键日期（美国）
+## 关键日期（美国，附 2027 年参考）
 
-| 日期 | 节点 |
-|---|---|
-| 11 月 26 日（周四） | 感恩节 |
-| 11 月 27 日（周五） | 黑色星期五 |
-| 11 月 28 日（周六） | 小企业星期六 |
-| 11 月 30 日（周一） | 网络星期一 |
-| 12 月上旬起 | 圣诞送礼季，按配送方式倒推最后下单日 |
-| 12 月 25 日 | 圣诞节 |
+| 节点 | 计算规则 | 2027 年日期 |
+|---|---|---|
+| 感恩节 | 11 月第 4 个周四 | 11 月 25 日（周四） |
+| 黑色星期五 | 感恩节次日 | 11 月 26 日（周五） |
+| 小企业星期六 | 黑五次日 | 11 月 27 日（周六） |
+| 网络星期一 | 黑五后的周一 | 11 月 29 日（周一） |
+| 圣诞送礼季 | 12 月上旬起，按配送方式倒推最后下单日 | 12 月上旬起 |
+| 圣诞节 | 固定日期 | 12 月 25 日 |
 
 ## 旺季的几个特点
 

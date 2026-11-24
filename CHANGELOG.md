@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.6.1 (2026-11-25)
+
+- Fixed Claude Code plugin install commands in `README.md` (`/plugin marketplace add` + `/plugin install marketing-skill-hub@aronhy-marketing`), added `network-environment` to the top intro, and added an inline usage example
+- Fixed duplicate `## Related skills` section in `cold-outreach/SKILL.md`
+- Refactored `ad-copy/SKILL.md` and `email-marketing/SKILL.md` to match the concise routing-table structure in `AGENTS.md` (moved details into `references/`)
+- Trimmed overly long `description` fields in `growth-strategy`, `network-environment`, `paid-ads` and `social-media` to reduce prompt overhead
+- Updated `paid-ads/references/peak-season-bfcm.md` key dates to 2027 with calculation rules (aligned with `global-holidays.md`)
+- Added Microsoft (Outlook / Hotmail) bulk sender requirements in `cold-outreach/references/cold-email-setup.md`
+- Clarified the CPA decomposition formula `(CPM ÷ 1000) ÷ (CTR × CVR)` across `ads-optimization` and `glossary.md`
+- Hardened `scripts/validate-skills.sh` (per-skill failure tracking, stricter reference checks, orphan detection, line/description limits, JSON validation) and added GitHub Actions CI (`.github/workflows/validate.yml`)
+- Improved `skills/ugc-video/scripts/extract_frames.sh` with `ffmpeg`/`ffprobe` dependency checks, short-video guard and `-fps_mode vfr` compatibility
+
 ## 2.6.0 (2026-11-08)
 
 - Added `network-environment` (网络环境检测): reads an IP check (e.g. ping123.app), rates ads back office, store, social and cold email scenarios, and gives fixes; references on IP types, platform risk signals, scenarios and incidents

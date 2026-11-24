@@ -1,6 +1,6 @@
 ---
 name: network-environment
-description: Diagnose whether a seller's network and account setup is safe for running ad accounts, store back offices (Shopify, Amazon), social accounts and cold email. Reads an IP check result (for example a ping123.app screenshot), asks how the network is used, rates each scenario as suitable, risky or unsuitable, and gives fixes. Also explains IP types and how platforms judge logins, and handles login challenges, locked accounts and blacklisted IPs. Use when the user asks about IPs, residential vs datacenter IPs, VPN or proxy nodes, which network to use for accounts, IP checks, verification prompts, account association or blacklisting. 中文关键词: IP, 住宅 IP, 机房 IP, 机场, 节点, 网络环境, IP 检测, ping123, 账号关联, 登录验证, 风控, 黑名单, 账号安全.
+description: Diagnose whether a seller's network and IP setup is safe for ad accounts, store back offices (Shopify, Amazon), social accounts and cold email. Reads IP check results (e.g. ping123.app), rates each scenario (suitable/risky/unsuitable), gives fixes, explains IP types, and handles login challenges or blacklisting. 中文关键词: IP, 住宅 IP, 机房 IP, 节点, 网络环境, IP 检测, ping123, 账号关联, 登录验证, 风控, 黑名单, 账号安全.
 ---
 
 # Network Environment (网络环境检测)

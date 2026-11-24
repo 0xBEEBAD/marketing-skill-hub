@@ -1,6 +1,6 @@
 ---
 name: social-media
-description: Grow brand accounts with organic content on TikTok, Instagram, YouTube (Shorts and long-form), Facebook, Pinterest, X, Reddit and LinkedIn for overseas markets (default US): which platform to pick, account and profile setup, content formats, posting cadence, platform search (SEO), metrics, repurposing one video across platforms, content pillars and a weekly content calendar. Use when the user asks about running social accounts, organic reach, followers, Reels, Shorts, TikTok or YouTube channels, what to post, how often, or content planning. 中文关键词: 社媒运营, 社交媒体, 自然流量, 涨粉, 账号运营, TikTok 运营, Instagram 运营, YouTube 运营, Reels, Shorts, Pinterest, 内容规划, 内容日历, 发什么, 发多少.
+description: Grow brand accounts with organic content on TikTok, Instagram, YouTube (Shorts/long-form), Facebook, Pinterest, X, Reddit and LinkedIn for overseas markets (default US): platform selection, account setup, formats, posting cadence, platform search, repurposing and content calendars. 中文关键词: 社媒运营, 自然流量, 涨粉, TikTok 运营, Instagram 运营, YouTube 运营, Reels, Shorts, Pinterest, 内容规划, 内容日历.
 ---
 
 # Social Media (社媒运营)

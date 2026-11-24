@@ -19,8 +19,10 @@ skills/<name>/
 ## Conventions
 
 - `name` in frontmatter must match the folder name; lowercase, hyphenated.
-- `description` says what the skill does and when to use it, with the words users actually type (English and Chinese terms such as 开发信 or 复盘 are welcome).
-- Keep `SKILL.md` short (under ~80 lines). Put depth in `references/`.
+- `description` says what the skill does and when to use it, with the words users actually type (English and Chinese terms such as 开发信 or 复盘 are welcome). Keep it concise (under ~500–600 characters) so the catalog stays lightweight.
+- Keep `SKILL.md` short (under ~80 lines) with a consistent structure: `## Gather context first`, `## What to do` routing table, `## How to work`, `## Core rules`, `## Related skills`. Put depth in `references/`.
+- Keep `SKILL.zh.md` as a concise Chinese guide and index pointing to `references/` rather than duplicating full playbooks.
+- `references/` files may be in English or Chinese; if written in Chinese, include an English `> For agents:` guidance line at the top so agents know when and how to apply it.
 - Every `SKILL.md` reads `.agents/product-context.md` first (template in `skills/growth-strategy/references/product-context-template.md`).
 - Worked examples use the fictional brands **CoreSeat** (B2C seat cushion) and **Brightwell Drinkware** (B2B manufacturer). Never use real brands as examples of what to copy.
 - Write instructions to the agent in the imperative. Be specific with numbers, and mark platform details that change often.

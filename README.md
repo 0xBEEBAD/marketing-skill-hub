@@ -1,8 +1,8 @@
 # Overseas Marketing Skills · 海外营销技能库
 
-> Agent Skills for taking a product overseas (default market: United States): Meta, Google and TikTok ads, multi-angle ad copy, UGC video, campaign reviews, cold email and outreach, creators, email marketing, 私域 (private-traffic) sales and organic social media. Install them into Claude, Codex, Cursor or any agent that supports the Agent Skills spec, and your AI works like an overseas growth team.
+> Agent Skills for taking a product overseas (default market: United States): Meta, Google and TikTok ads, multi-angle ad copy, UGC video, campaign reviews, cold email and outreach, creators, email marketing, 私域 (private-traffic) sales, organic social media and network environment checks. Install them into Claude, Codex, Cursor or any agent that supports the Agent Skills spec, and your AI works like an overseas growth team.
 >
-> 海外营销 Agent Skills 技能库（默认美国市场）：Meta / Google / TikTok 广告投放、多角度文案、UGC 视频、投放复盘、冷邮件与开发信、达人合作、邮件营销、私域成交、社媒运营。装进 Claude、Codex、Cursor 等支持 Agent Skills 规范的 AI 工具，让你的 AI 像一支出海增长团队一样干活。
+> 海外营销 Agent Skills 技能库（默认美国市场）：Meta / Google / TikTok 广告投放、多角度文案、UGC 视频、投放复盘、冷邮件与开发信、达人合作、邮件营销、私域成交、社媒运营、网络环境检测。装进 Claude、Codex、Cursor 等支持 Agent Skills 规范的 AI 工具，让你的 AI 像一支出海增长团队一样干活。
 
 [English](#english) · [中文](#中文)
 
@@ -21,7 +21,8 @@
 **Claude Code (plugin, recommended)**
 
 ```
-/plugin install marketing-skill-hub --marketplace aronhy/marketing-skill-hub
+/plugin marketplace add aronhy/marketing-skill-hub
+/plugin install marketing-skill-hub@aronhy-marketing
 ```
 
 **Any agent (Agent Skills CLI)**
@@ -68,12 +69,24 @@ Not sure where to start? Use `growth-strategy`. It builds a 90-day plan and poin
 skills/
 └── paid-ads/
     ├── SKILL.md       # Short entry point for the agent (English)
-    ├── SKILL.zh.md    # Chinese version for human readers
-    ├── references/    # Detailed playbooks, templates and worked examples, read on demand
+    ├── SKILL.zh.md    # Chinese reading guide
+    ├── references/    # Detailed playbooks, templates and worked examples (EN or 中文), read on demand
     └── scripts/       # Optional helper scripts
 ```
 
 Every `SKILL.md` starts with a `name` and `description`, so agents know when to use it.
+
+<details>
+<summary><strong>Example: what it looks like in practice</strong></summary>
+
+> **You:** "We sell a \$49 ergonomic seat cushion shipped from a US 3PL (60% gross margin). Meta CPA jumped from \$22 to \$38 this week — here's our Ads Manager screenshot."
+>
+> **Agent (`ads-optimization`):**
+> 1. Checks `.agents/product-context.md` (break-even CPA = \$29.40, break-even ROAS = 1.67).
+> 2. Decomposes `CPA ≈ (CPM ÷ 1000) ÷ (CTR × CVR)` from the screenshot and spots that CTR dropped from 1.9% to 1.1% while frequency climbed to 3.4 (creative fatigue, not landing page).
+> 3. Outputs a structured weekly review with at most 3 concrete next actions (pause fatigued ad set, launch 3 new conflict-hook variations via `ugc-video`, keep scaling campaign untouched for 72h).
+
+</details>
 
 ### Want more?
 
@@ -105,7 +118,8 @@ The open-source skills cover the foundations. **Pro** adds complete SOPs, real c
 **Claude Code（插件，推荐）**
 
 ```
-/plugin install marketing-skill-hub --marketplace aronhy/marketing-skill-hub
+/plugin marketplace add aronhy/marketing-skill-hub
+/plugin install marketing-skill-hub@aronhy-marketing
 ```
 
 **任意 AI 工具（Agent Skills 命令行）**
@@ -152,12 +166,24 @@ cp -r marketing-skill-hub/skills/* ~/.claude/skills/
 skills/
 └── paid-ads/
     ├── SKILL.md       # 给 AI 的精简入口（英文）
-    ├── SKILL.zh.md    # 中文阅读版
-    ├── references/    # 详细打法、模板和完整示例，按需读取
+    ├── SKILL.zh.md    # 中文阅读指南
+    ├── references/    # 详细打法、模板和完整示例（英文或中文），按需读取
     └── scripts/       # 可选的辅助脚本
 ```
 
 每个 `SKILL.md` 开头都有 `name` 和 `description`，AI 会据此判断什么时候调用它。
+
+<details>
+<summary><strong>效果示例：实际用起来是什么样？</strong></summary>
+
+> **你：** 「我们卖一款 49 美元的人体工学坐垫，美国海外仓发货，毛利率 60%。这周 Meta 广告 CPA 从 22 美元涨到 38 美元了，这是广告后台截图。」
+>
+> **AI（自动调用 `ads-optimization`）：**
+> 1. 先读取 `.agents/product-context.md`（确认保本 CPA = 29.4 美元，保本 ROAS = 1.67）。
+> 2. 从截图数据按 `CPA ≈（CPM ÷ 1000）÷（CTR × CVR）` 拆解，定位到频次升至 3.4、CTR 从 1.9% 掉到 1.1%（素材疲劳，而非落地页问题）。
+> 3. 输出结构化周报和最多 3 条可执行动作（关停疲劳素材、用 `ugc-video` 补 3 条新冲突开头、放量组 72 小时内不动预算）。
+
+</details>
 
 ### 想要更多？
 
